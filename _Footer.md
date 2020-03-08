@@ -1,1 +1,1 @@
-MIT @Pranava Giligar - 2020
+[Copyright (c) 2020 Pranava Giligar](https://github.com/pranavagiligar/velocity/blob/master/LICENSE)
