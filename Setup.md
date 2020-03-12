@@ -1,7 +1,7 @@
 1. Install free [IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/#section=mac) and opt for Kotlin in it 
 2. [Clone](https://github.com/pranavagiligar/demospring.git) this repository
 3. Setup MongoDB server. Easy one is to get free MongoDB database in a hosted server from [HERE](https://account.mongodb.com/account/login)
-   - Get setup of cloud MongoDB(Atlas) [HERE](docs/CLOUD_MONGODB_SETUP.md)   
+   - Get setup of cloud MongoDB(Atlas) [HERE](https://github.com/pranavagiligar/velocity/wiki/Setup-MongoDB)   
 4. Building the project
     1. For Windows: Open the Command prompt in the project directory
         * run the command `gradlew.bat clean bootRun`
