@@ -18,4 +18,4 @@
 
 Example MongoDB connection string looks like `mongodb://pranava:vel0city@localhost:27017/eventms`
 
-##### The setup of cloud MongoDB hosted server is [HERE](CLOUD_MONGODB_SETUP.md)
+##### The setup of cloud MongoDB hosted server is [HERE](https://github.com/pranavagiligar/velocity/wiki/Setup-MongoDB)
