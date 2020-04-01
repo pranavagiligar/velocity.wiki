@@ -12,3 +12,4 @@ Here are some webpages and Github links that helps to understand SpringBoot, Kot
 + [Access MongoDB data](https://spring.io/guides/gs/accessing-data-mongodb/)
 + [SpringBoot with Spring-Security, MongoDB and JWT authentication and authorization](https://bezkoder.com/spring-boot-jwt-auth-mongodb/)
 + [SpringBoot with JWT Authentication using Spring Security](https://auth0.com/blog/implementing-jwt-authentication-on-spring-boot/)
++ [JWT](https://jwt.io/introduction/)
