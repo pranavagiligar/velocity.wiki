@@ -6,6 +6,6 @@ in which `MONGO_URL_CON` is the MongoDB database URL of the MongoDB server which
    
 2. Like `MONGO_URL_CON` environment variable setup, `JWT_SECRET_KEY` also need to be set as environment variable. The key is any string which represent as encryption password
 
-3. The `application.properties` has a key called `com.velocity.jwtExpirationMs` which represents JWT expiration time in milliseconds. Default is 1-Day(86400000 ms)
+3. The `application.properties` has a key called `com.velocity.jwtExpirationMs` which represents JWT expiration time in milliseconds. Default is 1-Day(`86400000 ms`)
 
 4. The port number of the server can be configured in _`application.properties`_ file. Default port number is port `80`
